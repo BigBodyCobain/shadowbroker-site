@@ -10,16 +10,16 @@
     {
       "name": "SKILL.md",
       "role": "instructions",
-      "bytes": 10822,
-      "lines": 204,
-      "sha256": "149da0c7f1efdaaba71647ccb45569bee017b3c894ca9a79e8cb596ce8392735"
+      "bytes": 12624,
+      "lines": 240,
+      "sha256": "4e7022afd99c2dda31da8da0a8e5880cc6461db15fd45fa254c9c15170df1045"
     },
     {
       "name": "sb_public.py",
       "role": "code",
-      "bytes": 51904,
-      "lines": 1092,
-      "sha256": "44209cc88fc7a228e2866f0034366054744a213e920cbfc77ec08f696e80862d"
+      "bytes": 54606,
+      "lines": 1142,
+      "sha256": "eb4fe6d6a8363ebb949923f1a8c3684fbe92507029dc35eaf79e2282f62fc3dd"
     },
     {
       "name": "sb_camera.py",
@@ -29,11 +29,18 @@
       "sha256": "cc08ae5ec1a840288c14c7a696a42200de1393008d699e75334a1d36f2bf1c76"
     },
     {
+      "name": "sb_route.py",
+      "role": "code",
+      "bytes": 18101,
+      "lines": 408,
+      "sha256": "a64fbf1018543b42c69791b7313cd7c657cfa39b01493dee9508d2b5636fde63"
+    },
+    {
       "name": "skill.yaml",
       "role": "manifest",
-      "bytes": 1499,
-      "lines": 42,
-      "sha256": "165e707e8decb349bd61ce18db62c0bf9883e9c7d76ca2f499826bd0997dd164"
+      "bytes": 1659,
+      "lines": 43,
+      "sha256": "d3803ed98262274c9416a8cc093b1deab74a23b9032941d692da5b9428641ed9"
     }
   ]
 }
