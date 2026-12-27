@@ -1,11 +1,11 @@
 {
-  "stars": 11622,
-  "forks": 1846,
+  "stars": 12002,
+  "forks": 1934,
   "license": "AGPL-3.0",
-  "contributors": 34,
-  "release": "v0.9.84",
+  "contributors": 38,
+  "release": "v0.9.86",
   "mintAuthorityRevoked": true,
   "freezeAuthorityRevoked": true,
-  "supply": 999928118.023691,
-  "updated": "2026-11-23T21:17:57.233Z"
+  "supply": 956828236.504802,
+  "updated": "2026-12-27T17:14:14.642Z"
 }
